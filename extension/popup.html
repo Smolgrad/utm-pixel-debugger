@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>UTM &amp; Pixel Debugger</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div>
+      <h1>UTM &amp; Pixel Debugger</h1>
+      <p class="sub">UTM · Click IDs · Clean URL · Tag Audit</p>
+    </div>
+    <div id="countBadge" class="badge">0</div>
+  </header>
+  <main>
+    <div id="loading" class="muted">Scanning active tab…</div>
+    <div id="errorBox" class="error hidden"></div>
+    <section id="results" class="hidden">
+      <div class="actions">
+        <button id="copyCleanBtn" type="button">Copy Clean URL</button>
+        <button id="copyMdBtn" type="button" class="secondary">Copy Report</button>
+      </div>
+      <div id="warningsCard" class="card warn hidden">
+        <h2>Warnings</h2>
+        <ul id="warningsList" class="list"></ul>
+      </div>
+      <div class="card">
+        <h2>UTM &amp; Click IDs</h2>
+        <ul id="paramsList" class="list"></ul>
+      </div>
+      <div class="card">
+        <h2>Analytics &amp; Ad Pixels</h2>
+        <ul id="pixelsList" class="list"></ul>
+      </div>
+    </section>
+  </main>
+  <footer class="ftr">100% local · Zero telemetry · Active tab only</footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
