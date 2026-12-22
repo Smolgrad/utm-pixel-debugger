@@ -2,12 +2,17 @@
   "manifest_version": 3,
   "name": "UTM & Pixel Debugger — Tracking Params & Tag Audit",
   "short_name": "UTM & Pixels",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Inspect UTM tags, ad click IDs (gclid, yclid, fbclid, ttclid), clean URLs, and detect analytics pixels & duplicate tags.",
   "permissions": [
     "activeTab",
-    "scripting"
+    "scripting",
+    "alarms"
   ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
   "action": {
     "default_title": "UTM & Pixel Debugger",
     "default_popup": "popup.html",
