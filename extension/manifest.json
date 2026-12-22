@@ -3,7 +3,7 @@
   "name": "UTM & Pixel Debugger — Tracking Params & Tag Audit",
   "short_name": "UTM & Pixels",
   "version": "1.0.0",
-  "description": "Inspect UTM parameters, ad click IDs (gclid, yclid, fbclid, ttclid), clean URLs, and detect analytics pixels & duplicate tags locally.",
+  "description": "Inspect UTM tags, ad click IDs (gclid, yclid, fbclid, ttclid), clean URLs, and detect analytics pixels & duplicate tags.",
   "permissions": [
     "activeTab",
     "scripting"
